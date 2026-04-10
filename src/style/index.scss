@@ -1,0 +1,270 @@
+.colRight {
+    text-align: right;
+    padding-right: 20px;
+    vertical-align: middle;
+    font-weight: bold;
+}
+
+.el-pagination {
+
+    //总数
+    .el-pagination__total {
+        font-size: 20px
+    }
+
+    //上一页下一页页码
+    .btn-prev,
+    .btn-next,
+    .el-pager {
+        font-size: 20px
+    }
+
+    .number {
+        font-size: 16px;
+    }
+}
+
+.el-table {
+    border: 1px solid #d9d9d9 !important;
+    border-radius: 5px;
+}
+
+.el-table__inner-wrapper {
+    font-size: 14px !important;
+}
+
+/* 修改所有表格边框颜色 */
+.el-table--border,
+.el-table--group,
+.el-table td.el-table__cell,
+.el-table th.el-table__cell.is-leaf,
+.el-table__footer-wrapper td.el-table__cell {
+    border-color: #d9d9d9 !important;
+}
+
+//el-table表头
+.el-table__header {
+    height: 50px;
+    font-weight: bold;
+
+
+    .el-table__cell {
+        font-size: 14px !important;
+        color: black;
+        background-color: #fafafa !important;
+    }
+}
+
+//文本框 下拉框字体大小
+.el-input,
+.el-select__selection,
+.el-select-dropdown__item {
+    font-size: 14px !important;
+}
+
+.el-input__wrapper {
+    min-height: 31px !important;
+    border: 1px solid #d9d9d9;
+    border-radius: 5px;
+}
+
+.el-select__wrapper {
+    min-height: 35px !important;
+    border: 1px solid #d9d9d9;
+    border-radius: 5px;
+}
+
+.el-row {
+    font-size: 14px !important;
+    padding: 2px 0 2px 0;
+}
+
+//el-table 公共样式
+.eltableStyle {
+    height: 100% !important;
+    width: 100% !important;
+    overflow-y: auto !important;
+    font-size: 14px !important;
+
+    .cell {
+        text-align: center;
+        font-size: 14px !important;
+    }
+
+    th {
+        text-align: center;
+    }
+
+
+}
+
+//el-table默认标题和内容都居中
+.el-table__cell {
+    text-align: center !important;
+}
+
+//分页div
+.pageDiv {
+    font-size: 14px !important;
+    // height: 40px;
+    // line-height: 40px;
+    vertical-align: middle;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0 0 0;
+
+    .el-pagination__total,
+    .btn-prev,
+    .btn-next {
+        font-size: 14px;
+    }
+}
+
+//查询页最外层div
+.mainDiv {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    /* align-items: stretch; */
+    /* overflow: hidden; */
+}
+
+//按钮公共样式
+.el-button {
+    height: 35px !important;
+    font-size: 15px !important;
+    font-family: 微软雅黑;
+}
+
+.el-date-editor {
+    width: 100% !important;
+}
+
+//form表单标题样式
+.el-form-item__label {
+    font-size: 16px !important;
+    padding: 0 15px 0 0 !important;
+}
+
+.el-dialog {
+    padding: 0 !important;
+}
+
+//给dialog主体部分加上间隔
+.el-dialog__body {
+    padding: 20px 25px 20px 25px;
+}
+
+//dialog头部样式
+.el-dialog__header {
+    background-color: #f8f7f7;
+    color: #333333;
+    font-size: 16px;
+    font-weight: bolder;
+    height: 60px;
+    line-height: 60px;
+    vertical-align: middle;
+    text-align: left;
+    padding-left: 25px;
+    border-bottom: 1px solid #d9d9d9;
+
+    .el-dialog__close {
+        font-size: 20px;
+    }
+}
+
+//dialog底部样式
+.el-dialog__footer {
+    padding: 0 0 20px 0;
+    text-align: center !important;
+}
+
+//详情页审批各阶段标题
+.titleLabel {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.el-main {
+    background-color: #f4f4f5;
+    padding: 15px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.thisTree {
+    padding: 10px;
+}
+
+//树菜单子节点
+.thisTree>.el-tree-node {
+    font-size: 16px !important;
+    color: #333;
+}
+
+//树菜单子节点选中样式
+.thisTree .el-tree-node.is-current>.el-tree-node__content {
+    background-color: #e1e1e1;
+    color: #ae1f25;
+    text-align: center;
+    line-height: 19px;
+    border: 1px #b8a5b4 solid;
+}
+
+//树菜单节点经过样式hover
+.thisTree .el-tree-node__content:hover {
+    font-weight: bold;
+}
+
+//折叠面板标题样式
+.el-collapse-item__title {
+    padding-left: 20px;
+    font-weight: bold;
+}
+
+//折叠面板标题下方边框
+.el-collapse-item__header {
+    border-bottom: 1px solid #f2f2f2 !important;
+}
+
+//el-form标题过长处理
+.el-form {
+
+    .el-form-item__label {
+        font-size: 14px !important;
+        color: #333;
+    }
+
+    .custom-label {
+        display: inline-block;
+        width: 100%;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}
+
+//a标签样式
+.link-blue {
+    color: #1890ff !important;
+    text-decoration: underline !important;
+    cursor: pointer;
+}
+
+.link-blue:hover {
+    color: #096dd9 !important;
+}
+
+//折叠面板样式
+.el-collapse-item__title {
+    width: 100% !important;
+}
+
+//折叠面板
+.el-collapse-item__content {
+    padding-bottom: 0px;
+}
